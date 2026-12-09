@@ -1,0 +1,29 @@
+#gameContainer{
+    text-align: center;
+}
+
+body{
+    background-color: #1a1f24;
+    color: #f1f5f9;
+}
+
+#gameBoard {
+    border: 3px solid;
+}
+#scoreText{
+    font-family: "consolas", monospace;
+    font-size: 100px;
+}
+#resetBtn{
+    font-family: sans-serif, monospace;
+    font-size: 30px;
+    width: 110px;
+    height: 50px;
+    border-radius: 12px;
+    cursor: pointer;
+    border: 4px solid;
+    background-color: #ccfbaf;  /* Matches your yellow ball */
+    color: #1a1f24;
+
+}
+
