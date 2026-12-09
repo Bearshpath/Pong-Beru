@@ -1,7 +1,5 @@
 # Pong-Beru
 
-Try it out: https://bearshpath.github.io/Pong-Beru/
-
 # Pong Game (HTML5 Canvas & JavaScript)
 
 A two-player Pong game built from scratch using HTML5 Canvas, CSS, and Vanilla JavaScript.  
@@ -87,3 +85,10 @@ Because objects move in discrete steps each frame, a moving ball briefly enters 
 
 1. Download or clone the project folder containing `index.html`, `style.css`, and `script.js`.
 2. Open `index.html` in any modern web browser.
+
+# Try It Out:
+- https://bearshpath.github.io/Pong-Beru/
+
+# Sample Video
+![Pong Gameplay](./gameplay.gif)
+
