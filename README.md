@@ -5,7 +5,7 @@
 A two-player Pong game built from scratch using HTML5 Canvas, CSS, and Vanilla JavaScript.  
 I built this project to learn and master core 2D game development mechanics—such as frame-based velocity, input state tracking, vector movement, and edge collision resolution—that I will later use for a game I want to create.
 
-**Time Invested:** [X] days  
+**Time Invested:** 6 days  
 **Tech Stack:** HTML5 Canvas, CSS3, Vanilla JavaScript
 
 ---
