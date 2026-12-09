@@ -1,5 +1,7 @@
 # Pong-Beru
 
+Try it out: https://bearshpath.github.io/Pong-Beru/
+
 # Pong Game (HTML5 Canvas & JavaScript)
 
 A two-player Pong game built from scratch using HTML5 Canvas, CSS, and Vanilla JavaScript.  
